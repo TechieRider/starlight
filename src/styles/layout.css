@@ -2,6 +2,28 @@
   --sl-content-width: 110rem;
 }
 
+.sl-container:where(.astro-7nkwcw3z) {
+   --sl-content-width: 110rem;
+}
+
+.copy:where(.astro-jbfsktt5)>:where(.astro-jbfsktt5) {
+    max-width: 100ch;
+}
+
+.astro-jbfsktt5 img {
+  border: 1px black solid;
+  background: lightslategrey;
+  border-radius: 50%;
+}
+
+.astro-jbfsktt5 {
+  margin-bottom: 1px;
+}
+
+.astro-zntqmydn article {
+  background-color: whitesmoke;
+}
+
 .mermaid {
   background: white;
   border: 1px solid var(--sl-color-hairline);
