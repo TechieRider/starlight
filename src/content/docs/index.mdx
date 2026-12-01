@@ -3,11 +3,11 @@ title: Johnny´s Starlight
 description: This is Johnny Engströms portfolio
 template: splash # Remove or comment out this line to display the site sidebar on this page.
 hero:
-  tagline: Johnny is a technical writer and a documentation engineer.
+  tagline: Combining a decade of software engineering experience with technical communication, documentation engineering and knowledge management.
   image:
     file: ../../assets/johnny.png
   actions:
-    - text: Example Guides
+    - text: Explore My Work
       link: /starlight/guides/example/
       icon: right-arrow
     - text: Built on Starlight
@@ -22,28 +22,33 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 This portfolio contains the following segments:
 
-<CardGrid stagger>
-	<Card title="Example Guides" icon="pencil">
-		To demonstrate the ability to write documentation to different personas.
+<CardGrid>
+	<Card title="Technical Communications and DX" icon="pencil">
+		Technical documentation tailored for different audiences, helping users understand and apply complex information
 
-		[See examples](/starlight/guides/example/)
+		See [Technical Communication](/starlight/guides/example/)
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
-	<Card title="Traffic Analytics" icon="analytics">
-		To demonstrate the abilty to analyze users interaction with the documentation.
+	<Card title="Documentation Engineering" icon="code-branch">
+		DocOps solutions, automation, and quality controls that improve documentation reliability and reduce manual effort.
 
-		[See Report](/starlight/tools/litlyx/)
+		See [Documentation Engineering](/starlight/tools/litlyx/)
+	</Card>
+	<Card title="Information Analysis & Insights" icon="magnifier">
+		Exploring information through research, data analysis and visualization to identify patterns and meaningful insights.
+
+		See [Information Analysis](/starlight/dx/casestudy/)
+	</Card>
+	<Card title="Knowledge Management & Engineering" icon="open-book">
+		Creating solutions to share knowledge to internal and external stakeholders and AI agents.
+
+		See [Knowledge Engineering](/starlight/knowledge/raspberry-pi-5/)
+	</Card>
+	<Card title="Analytics & Visualisations" icon="analytics">
+		*Under development*
+	</Card>
+	<Card title="Experience Mapping" icon="information">
+		Description of projects within this portfolio. Also mapping of these projects to my experiences.
+
+		[See Report](/starlight/reference/example/)
 	</Card>
 </CardGrid>
