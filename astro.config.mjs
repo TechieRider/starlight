@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import starlightAiChatbot from 'starlight-ai-chatbot';
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,6 +13,7 @@ export default defineConfig({
 			customCss: [
 				'./src/styles/layout.css'
 			],
+			plugins: [starlightAiChatbot({ widgetId: 'asyntai_429f31420ae8' })],
 			head: [
 				{
 					tag: 'script',
